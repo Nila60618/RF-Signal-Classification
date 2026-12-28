@@ -1,4 +1,4 @@
-📡 RF Signal Classification using Machine Learning
+RF Signal Classification using Machine Learning
 
 A simple learning project exploring how computers can identify different types of radio signals!
 
