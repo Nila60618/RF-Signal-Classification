@@ -10,6 +10,8 @@ Using the RadioMod-R16 dataset, I developed a Random Forest classification model
 
 It's a small hands-on project built to explore the connection between signal processing and machine learning.
 
+---
+
 What does this project do?
 
 The project takes radio signals as input, extracts useful information from them and uses a trained machine learning model to classify their modulation types.
